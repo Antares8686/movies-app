@@ -1,0 +1,25 @@
+@font-face {
+  font-family: Desas ;
+  src: url(.//assets/Playwrite_DE_SAS/PlaywriteDESAS-VariableFont_wght.ttf);
+}
+
+@import "tailwindcss";
+
+:root {
+  --color-bg: #0d577e; /* main background - dark cinematic feel */
+  --color-surface: #06ccf8; /* cards and navbar */
+  --color-logo: #fa0505; /* Netflix-style red accent */
+  --color-search: #b3d7ef; /* IMDb-style gold accent */
+  --color-text: #f1f1f1; /* main text */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-visited: #f80404; /* subtle text */
+  --color-shadow: #2a2a35; /* borders and dividers */
+  --color-hover: #052efa; /* hover states */
+  --color-links: #0519fa;
+  --color-gradient-end: #b81d24;
+}
+
+@theme{
+  --font-desas: Desas,"sans serif";
+}
